@@ -1,4 +1,7 @@
+leakdev0410
 # Superpowers
+
+> **Note:** This is a fork. Original project by obra: https://github.com/obra/superpowers
 
 Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
 
@@ -11,7 +14,7 @@ If this sounds like someone you know, definitely send them our way.
 
 ## Quickstart
 
-Give your agent Superpowers: [Claude Code](#claude-code), [Codex CLI](#codex-cli), [Codex App](#codex-app), [Factory Droid](#factory-droid), [Gemini CLI](#gemini-cli), [OpenCode](#opencode), [Cursor](#cursor), [GitHub Copilot CLI](#github-copilot-cli).
+Give your agent Superpowers: [Claude Code](#claude-code), [Codex CLI](#codex-cli), [Codex App](#codex-app), [Factory Droid](#factory-droid), [Gemini CLI](#gemini-cli), [Antigravity CLI](#antigravity-cli), [OpenCode](#opencode), [Cursor](#cursor), [GitHub Copilot CLI](#github-copilot-cli).
 
 ## How it works
 
@@ -98,7 +101,7 @@ Superpowers is available via the [official Codex plugin marketplace](https://git
 - Register the marketplace:
 
   ```bash
-  droid plugin marketplace add https://github.com/obra/superpowers
+  droid plugin marketplace add https://github.com/leakdev0410/superpowers
   ```
 
 - Install the plugin:
@@ -112,13 +115,27 @@ Superpowers is available via the [official Codex plugin marketplace](https://git
 - Install the extension:
 
   ```bash
-  gemini extensions install https://github.com/obra/superpowers
+  gemini extensions install https://github.com/leakdev0410/superpowers
   ```
 
 - Update later:
 
   ```bash
   gemini extensions update superpowers
+  ```
+
+### Antigravity CLI
+
+- Install the plugin:
+
+  ```bash
+  agy plugin install https://github.com/leakdev0410/superpowers
+  ```
+
+- Or if you are migrating from Gemini CLI, you can import your existing extensions:
+
+  ```bash
+  agy plugin import gemini
   ```
 
 ### OpenCode
@@ -129,7 +146,7 @@ already use it in another harness.
 - Tell OpenCode:
 
   ```
-  Fetch and follow instructions from https://raw.githubusercontent.com/obra/superpowers/refs/heads/main/.opencode/INSTALL.md
+  Fetch and follow instructions from https://raw.githubusercontent.com/leakdev0410/superpowers/refs/heads/main/.opencode/INSTALL.md
   ```
 
 - Detailed docs: [docs/README.opencode.md](docs/README.opencode.md)
